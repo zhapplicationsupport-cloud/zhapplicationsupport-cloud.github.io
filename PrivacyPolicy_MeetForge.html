@@ -89,11 +89,12 @@
       #uk:target { display: block; }
       #uk:target ~ #en { display: none; }
 
-      /* Highlight the active tab based on the current :target */
-      .lang-switch a[href="#en"] { background: var(--accent); color: #fff; }
-      .lang-switch a[href="#uk"] { background: transparent; color: var(--fg); }
-      #uk:target ~ .lang-switch a[href="#en"] { background: transparent; color: var(--fg); }
-      #uk:target ~ .lang-switch a[href="#uk"] { background: var(--accent); color: #fff; }
+      /* Highlight the active tab: each section highlights its own language
+         (a section is visible only when active), so the nav is always correct. */
+      #en .lang-switch a[href="#en"] { background: var(--accent); color: #fff; }
+      #en .lang-switch a[href="#uk"] { background: transparent; color: var(--fg); }
+      #uk .lang-switch a[href="#uk"] { background: var(--accent); color: #fff; }
+      #uk .lang-switch a[href="#en"] { background: transparent; color: var(--fg); }
     </style>
   </head>
   <body>

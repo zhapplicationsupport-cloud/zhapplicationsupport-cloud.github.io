@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curiokin — Privacy Policy</title>
+  <meta name="description" content="Privacy policy for Curiokin, a privacy-first learning app for children. No accounts, no ads, no tracking.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #0071e3;
+      --card: #f5f5f7;
+      --border: #d2d2d7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --fg: #f5f5f7;
+        --muted: #a1a1a6;
+        --accent: #2997ff;
+        --card: #1c1c1e;
+        --border: #38383a;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding: 0 20px;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 0 80px; }
+    header { margin-bottom: 32px; }
+    h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.02em; }
+    .updated { color: var(--muted); font-size: 15px; margin: 0; }
+    h2 { font-size: 22px; margin: 36px 0 10px; letter-spacing: -0.01em; }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .lang-switch {
+      display: inline-flex; gap: 2px; background: var(--card);
+      border: 1px solid var(--border); border-radius: 980px; padding: 3px; margin-bottom: 28px;
+    }
+    .lang-switch a { font-size: 15px; padding: 6px 16px; border-radius: 980px; color: var(--fg); }
+    .lang-switch a:hover { text-decoration: none; }
+    .note {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px 18px; margin: 20px 0;
+    }
+    .note p { margin: 0; color: var(--fg); }
+    footer {
+      margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 15px;
+    }
+
+    /* Pure-CSS language toggle via :target — no JavaScript.
+       Default shows English; #uk shows Ukrainian and hides English. */
+    #en { display: block; }
+    #uk { display: none; }
+    #uk:target { display: block; }
+    #uk:target ~ #en { display: none; }
+    /* Підсвітка активної пігулки: кожна секція підсвічує свою мову (секція
+       видима лише коли активна), тож нав у ній завжди показує правильний стан. */
+    #en .lang-switch a[href="#en"] { background: var(--accent); color: #fff; }
+    #en .lang-switch a[href="#uk"] { background: transparent; color: var(--fg); }
+    #uk .lang-switch a[href="#uk"] { background: var(--accent); color: #fff; }
+    #uk .lang-switch a[href="#en"] { background: transparent; color: var(--fg); }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- UKRAINIAN (placed first so CSS can toggle English off) -->
+    <section id="uk">
+      <nav class="lang-switch" aria-label="Language">
+        <a href="#en">English</a>
+        <a href="#uk">Українська</a>
+      </nav>
+      <header>
+        <h1>Curiokin — Політика приватності</h1>
+        <p class="updated">Останнє оновлення: 1 грудня 2026</p>
+      </header>
+
+      <p>Curiokin («застосунок») — навчальний застосунок для дітей, створений із пріоритетом приватності. Ця політика пояснює, що застосунок робить і чого не робить з вашими даними.</p>
+
+      <h2>Які дані ми збираємо</h2>
+      <p>Жодних. Curiokin не збирає, не передає й не поширює персональних даних. Немає акаунтів, аналітики, реклами чи трекінгу. Застосунок працює офлайн.</p>
+
+      <h2>Що зберігається на пристрої</h2>
+      <p>Щоб застосунок працював, локально на пристрої зберігається лише:</p>
+      <ul>
+        <li>обране дитиною ім'я (псевдонім, не справжнє ім'я) та значок-емодзі;</li>
+        <li>обрані мови та рівень складності;</li>
+        <li>навчальний прогрес і лічильник щоденної серії;</li>
+        <li>налаштування (звук, нагадування).</li>
+      </ul>
+
+      <h2>Синхронізація через iCloud (необов'язково)</h2>
+      <p>Якщо ви увійшли в iCloud, застосунок синхронізує прогрес і профіль між <strong>вашими власними</strong> пристроями через приватний iCloud від Apple (CloudKit і iCloud Key-Value Store). Ми не маємо доступу до цих даних — вони лишаються у вашому приватному акаунті Apple. Діє <a href="https://www.apple.com/legal/privacy/">Політика приватності Apple</a>.</p>
+
+      <h2>Покупки</h2>
+      <p>Застосунок пропонує необов'язкову підписку та разову покупку. Усі платежі обробляє <strong>Apple</strong> через App Store і ваш Apple ID. Ми не бачимо й не отримуємо платіжних даних.</p>
+
+      <h2>Сповіщення</h2>
+      <p>Щоденні нагадування необов'язкові й вимкнені за замовчуванням. Їх вмикає дорослий, а система спершу запитує дозвіл. Нагадування плануються локально — жодні дані нікуди не надсилаються.</p>
+
+      <div class="note">
+        <p><strong>Діти.</strong> Curiokin створений для дітей і відповідає категорії Apple Kids. Оскільки персональних даних не збираємо, застосунок не збирає дані від дітей і не містить поведінкової реклами. Дії, що виводять за межі застосунку (зовнішні посилання, покупки), приховані за батьківською перепоною.</p>
+      </div>
+
+      <h2>Зміни</h2>
+      <p>Ми можемо оновлювати цю політику; дата вгорі відображає актуальну версію.</p>
+
+      <footer>
+        Питання? Напишіть на <a href="mailto:zhapplicationsupport@gmail.com">zhapplicationsupport@gmail.com</a>.
+      </footer>
+    </section>
+
+    <!-- ENGLISH (default) -->
+    <section id="en">
+      <nav class="lang-switch" aria-label="Language">
+        <a href="#en">English</a>
+        <a href="#uk">Українська</a>
+      </nav>
+      <header>
+        <h1>Curiokin — Privacy Policy</h1>
+        <p class="updated">Last updated: 1 December 2026</p>
+      </header>
+
+      <p>Curiokin (“the app”) is a learning app for children, built with privacy at its core. This policy explains what the app does and does not do with your data.</p>
+
+      <h2>Data we collect</h2>
+      <p>None. Curiokin does not collect, transmit, or share any personal data. There are no accounts, no analytics, no advertising, and no tracking. The app works offline.</p>
+
+      <h2>What is stored on your device</h2>
+      <p>To make the app work, the following is saved locally on your device only:</p>
+      <ul>
+        <li>the nickname (not a real name) and emoji icon your child chooses;</li>
+        <li>the chosen languages and difficulty level;</li>
+        <li>learning progress and the daily “streak” counter;</li>
+        <li>settings, such as sound and reminders.</li>
+      </ul>
+
+      <h2>iCloud sync (optional)</h2>
+      <p>If you are signed in to iCloud, the app syncs progress and profile across <strong>your own</strong> devices through Apple’s private iCloud (CloudKit and iCloud Key-Value Store). We have no access to this data — it stays within your private Apple account. <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a> applies.</p>
+
+      <h2>Purchases</h2>
+      <p>The app offers an optional subscription and a one-time purchase. All payments are processed by <strong>Apple</strong> through the App Store and your Apple ID. We never see or receive your payment details.</p>
+
+      <h2>Notifications</h2>
+      <p>Daily reminders are optional and turned off by default. An adult switches them on, and the system asks for permission first. Reminders are scheduled locally — no data is sent anywhere.</p>
+
+      <div class="note">
+        <p><strong>Children.</strong> Curiokin is designed for children and follows Apple’s Kids Category guidelines. Because we collect no personal data, the app does not knowingly gather data from children and contains no behavioral advertising. Actions that leave the app (external links, purchases) are placed behind a parental gate.</p>
+      </div>
+
+      <h2>Changes</h2>
+      <p>We may update this policy; the date above reflects the latest version.</p>
+
+      <footer>
+        Questions? Contact <a href="mailto:zhapplicationsupport@gmail.com">zhapplicationsupport@gmail.com</a>.
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
