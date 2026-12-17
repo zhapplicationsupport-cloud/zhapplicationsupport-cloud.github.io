@@ -73,7 +73,7 @@
 
         .apps-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
             gap: 24px;
         }
 
@@ -310,6 +310,18 @@
                         <span class="large">App Store</span>
                     </span>
                 </a>
+            </div>
+            <div class="app-card">
+                <img class="app-icon-img" src="icons/curiokin.png" alt="Curiokin icon">
+                <h3>Curiokin: Picture Dictionary</h3>
+                <p>An offline picture dictionary for the whole family: learn words in 40+ languages with pictures, pronunciation and fun quizzes.</p>
+                <!-- Curiokin is not on the App Store yet: the button links to it after release (index-after-release.html) -->
+                <span class="app-store-button" style="background:#718096; cursor:default;">
+                    <span class="app-store-text">
+                        <span class="small">Coming soon to the</span>
+                        <span class="large">App Store</span>
+                    </span>
+                </span>
             </div>
             <!-- Add more app cards here as new apps are released -->
         </div>
